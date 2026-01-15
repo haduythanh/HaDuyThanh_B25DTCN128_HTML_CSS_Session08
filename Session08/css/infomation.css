@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fff7ed;
+    color: #3f2a1d;
+}
+
+.header {
+    color: #78350f;
+    background-color: #fde68a;
+    text-align: center;
+    padding: 52px;
+    height: 160px;
+}
+ .menu {
+    padding-top: 14px;
+    background-color: #fed7aa;
+    text-align: center;
+    height: 46px;
+    color: #78350f;
+}
+.menu a {
+    color: #7c2d12;
+    text-decoration: none;
+    padding: 5px;
+}
+
+.menu a b:hover {
+    background-color: #78350f;
+    color: white;
+    padding: 10px;
+    transition: all 0.3s linear;
+    border-radius:8px;
+}
+
+.hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+.hero-text-left {
+    position: absolute;
+    left: 40px;
+    bottom: 400px;
+    background-color: white;
+    padding: 25px;
+    border-radius:15px ;
+    max-width: 400px;
+    line-height: 1.4;
+}
+.section {
+    text-align: center;
+    color: #92400e;
+    line-height: 3;
+    margin: 30px;
+}
+.chose {
+    text-align: center;
+    color: #92400e;
+    line-height: 3;
+    margin: 30px;
+}
+.core {
+    text-align: center;
+    color: #92400e;
+    line-height: 3;
+    margin: 30px;
+}
+
+.divP {
+    line-height: 2;
+}
+.footer {
+    text-align: center;
+    background-color: #78350f;
+    color: white;
+    height: 90px;
+    padding: 25px;
+}
